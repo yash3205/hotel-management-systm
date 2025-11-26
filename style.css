@@ -1,0 +1,187 @@
+/* ---------------- GLOBAL STYLES ---------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 30px;
+    color: #444;
+}
+
+/* ---------------- NAVBAR ---------------- */
+header {
+    width: 100%;
+    height: 70px;
+    background: #93dfda;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    color: #97d0e1;
+    font-weight: 600;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #9bedf0;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background: #afeeef;
+    color: #8cf0de;
+    border-radius: 5px;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1501117716987-c8e1ecb210d9') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-text h1 {
+    color: #8ee5eb;
+    font-size: 55px;
+    text-shadow: 3px 3px 10px rgb(133, 223, 209);
+}
+
+.hero-text p {
+    color: #90d9df;
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+.hero-text button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 18px;
+    background: #ffcc00;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-text button:hover {
+    background: #ffaa00;
+}
+
+/* ---------------- ROOMS SECTION ---------------- */
+.rooms-section {
+    padding: 80px 40px;
+    background: #b5f0e3;
+}
+
+.rooms-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 20px;
+}
+
+.room-card {
+    background: #a1d7de;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(171, 225, 213, 0.2);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.room-card:hover {
+    transform: scale(1.03);
+}
+
+.room-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.room-card .info {
+    padding: 15px;
+}
+
+.room-card h3 {
+    margin-bottom: 8px;
+}
+
+.room-card p {
+    color: #78e1d8;
+}
+
+/* ---------------- BOOKING FORM ---------------- */
+.booking-section {
+    padding: 80px 40px;
+    background: #a1e4e2;
+}
+
+#bookingForm {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm button {
+    margin-bottom: 15px;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+#bookingForm button {
+    background: #8ed5db;
+    color: #79d8c5;
+    cursor: pointer;
+}
+
+#bookingForm button:hover {
+    background: #89e3df;
+}
+
+/* ---------------- CONTACT SECTION ---------------- */
+.contact-section {
+    padding: 60px 40px;
+    background: #a3e0e1;
+    text-align: center;
+}
+
+/* ---------------- FOOTER ---------------- */
+footer {
+    background: #7ee5cf;
+    padding: 20px;
+    text-align: center;
+    color: #94d9e8;
+    margin-top: 40px;
+}

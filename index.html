@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========== HEADER / NAVBAR ========== -->
+    <header>
+        <div class="logo">Grand Royal Hotel</div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Welcome to Grand Royal Hotel</h1>
+            <p>Experience Luxury & Comfort With Us</p>
+            <button onclick="scrollToBooking()">Book Your Stay</button>
+        </div>
+    </section>
+
+    <!-- ========== ROOMS SECTION ========== -->
+    <section id="rooms" class="rooms-section">
+        <h2>Our Rooms</h2>
+        <div class="rooms-container" id="roomList"></div>
+    </section>
+
+    <!-- ========== BOOKING SECTION ========== -->
+    <section id="booking" class="booking-section">
+        <h2>Book a Room</h2>
+
+        <form id="bookingForm">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <input type="text" id="phone" placeholder="Phone Number" required>
+            <select id="roomType" required>
+                <option value="">Select Room Type</option>
+                <option value="Deluxe">Deluxe Room</option>
+                <option value="Suite">Suite Room</option>
+                <option value="Single">Single Room</option>
+                <option value="Double">Double Room</option>
+            </select>
+            <input type="date" id="checkin" required>
+            <input type="date" id="checkout" required>
+
+            <button type="submit">Submit Booking</button>
+        </form>
+
+        <p id="bookingMsg"></p>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+
+        <p>📍 Address: Mumbai, India</p>
+        <p>📞 Phone: +91 9876543210</p>
+        <p>📧 Email: info@grandhotel.com</p>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <p>© 2025 Grand Royal Hotel | All Rights Reserved</p>
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
